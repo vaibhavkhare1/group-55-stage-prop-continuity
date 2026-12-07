@@ -1,0 +1,41 @@
+........................................................................ [ 46%]
+........................................................................ [ 93%]
+..........                                                               [100%]
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.16-final-0 _______________
+
+Name                            Stmts   Miss  Cover   Missing
+-------------------------------------------------------------
+src/__init__.py                     0      0   100%
+src/app/__init__.py                 0      0   100%
+src/app/__main__.py                 2      2     0%   2-4
+src/app/cli.py                     83      1    99%   119
+src/config.py                      18      0   100%
+src/continuity/__init__.py          0      0   100%
+src/continuity/queries.py          44      1    98%   62
+src/continuity/rules.py           132      0   100%
+src/contracts.py                  138      7    95%   104, 107, 110, 115, 117, 124, 127
+src/data/__init__.py                0      0   100%
+src/data/build_db.py               34      8    76%   29, 40-43, 48-50
+src/data/db.py                     13      0   100%
+src/data/load_script_lines.py      16     16     0%   10-33
+src/data/seed.py                   27      0   100%
+src/data/seed_data.py              22      0   100%
+src/demo.py                        34     34     0%   8-60
+src/dialogue/__init__.py            0      0   100%
+src/dialogue/manager.py           125     12    90%   24, 26-27, 82, 100, 110-111, 121-124, 130
+src/engine.py                     175      7    96%   44, 186, 193-195, 231, 245
+src/evaluate.py                   194    116    40%   83-99, 111-129, 140-148, 153-175, 182, 215-238, 268-331, 335
+src/governance/__init__.py          0      0   100%
+src/governance/approvals.py        14      0   100%
+src/governance/audit.py            12      0   100%
+src/governance/gates.py            57      8    86%   44, 55, 57, 68, 70, 76, 85, 91
+src/governance/outbox.py           24      2    92%   20, 22
+src/nlu/__init__.py                 1      0   100%
+src/nlu/gazetteer.py               62      0   100%
+src/nlu/llm_fallback.py            14      0   100%
+src/nlu/parser.py                 118      5    96%   94-96, 140, 142
+-------------------------------------------------------------
+TOTAL                            1359    219    84%
+Coverage JSON written to file evidence/coverage.json
+154 passed in 8.69s
