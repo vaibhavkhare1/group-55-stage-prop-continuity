@@ -1,0 +1,29 @@
+id,production_id,act_no,scene_no,seq,title,location,transition_min_after
+S-1-1,P-01,1,1,1,Witches meet on the heath,Heath,1
+S-1-2,P-01,1,2,2,Report from the battlefield,Camp near Forres,1
+S-1-3,P-01,1,3,3,Witches greet Macbeth and Banquo,Heath,1
+S-1-4,P-01,1,4,4,Duncan names his heir,Palace at Forres,1
+S-1-5,P-01,1,5,5,Lady Macbeth reads the letter,Inverness castle,1
+S-1-6,P-01,1,6,6,Duncan arrives at the castle,Castle gate,1
+S-1-7,P-01,1,7,7,Macbeth wavers,Castle hall,8
+S-2-1,P-01,2,1,8,The dagger,Castle court,1
+S-2-2,P-01,2,2,9,The murder,Castle court,1
+S-2-3,P-01,2,3,10,The knocking and the discovery,Castle gate,1
+S-2-4,P-01,2,4,11,Omens outside the castle,Outside the castle,8
+S-3-1,P-01,3,1,12,Macbeth as king,Palace at Forres,1
+S-3-2,P-01,3,2,13,Doubts,Palace at Forres,1
+S-3-3,P-01,3,3,14,Banquo is ambushed,Park near the palace,1
+S-3-4,P-01,3,4,15,The banquet,Banquet hall,1
+S-3-5,P-01,3,5,16,The witches plot,Heath,1
+S-3-6,P-01,3,6,17,Lennox suspects,Forres,8
+S-4-1,P-01,4,1,18,The cauldron,Cave,1
+S-4-2,P-01,4,2,19,Macduff's family,Macduff's castle,1
+S-4-3,P-01,4,3,20,Malcolm tests Macduff,England,8
+S-5-1,P-01,5,1,21,The sleepwalking,Dunsinane,1
+S-5-2,P-01,5,2,22,Rebels march,Country near Dunsinane,1
+S-5-3,P-01,5,3,23,Macbeth prepares,Dunsinane,1
+S-5-4,P-01,5,4,24,Birnam Wood,Birnam Wood,1
+S-5-5,P-01,5,5,25,The queen is dead,Dunsinane,1
+S-5-6,P-01,5,6,26,Malcolm's army arrives,Dunsinane gates,1
+S-5-7,P-01,5,7,27,Macbeth meets Young Siward,Dunsinane field,1
+S-5-8,P-01,5,8,28,Macduff and Macbeth,Dunsinane field,8
