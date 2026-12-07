@@ -1,0 +1,69 @@
+scene_id,prop_id,required_version,holder_start,holder_end,state_in,state_out,placed_at
+S-1-1,PR-018,V1,,,intact,intact,Heath
+S-1-2,PR-016,V1,,,intact,intact,Camp
+S-1-2,PR-021,V1,,,intact,intact,Camp
+S-1-2,PR-023,V1,C-13,C-13,bloodied,bloodied,Camp
+S-1-2,PR-029,V1,,,intact,intact,Camp
+S-1-2,PR-005,V1,C-05,C-05,intact,intact,Camp
+S-1-3,PR-018,V1,,,intact,intact,Heath
+S-1-4,PR-005,V1,C-05,C-05,intact,intact,Palace
+S-1-4,PR-008,V1,,,intact,intact,Palace
+S-1-4,PR-030,V1,C-05,C-05,intact,intact,Palace
+S-1-5,PR-003,V1,C-02,C-02,intact,intact,Castle hall
+S-1-6,PR-005,V1,C-05,C-05,intact,intact,Castle gate
+S-1-6,PR-010,V1,,,intact,intact,Castle gate
+S-1-7,PR-006,V1,,,intact,intact,Castle hall
+S-1-7,PR-027,V1,,,intact,intact,Castle hall
+S-1-7,PR-007,V1,,,intact,intact,Castle hall
+S-2-1,PR-001,V1,C-01,C-01,intact,intact,Castle court
+S-2-1,PR-010,V1,C-12,C-12,intact,intact,Castle court
+S-2-1,PR-011,V1,,,intact,intact,Offstage
+S-2-2,PR-001,V2,C-01,C-01,bloodied,bloodied,Castle court
+S-2-2,PR-002,V1,C-01,C-02,intact,intact,Castle court
+S-2-2,PR-015,V1,,,intact,intact,Castle court
+S-2-2,PR-006,V1,,,intact,intact,Castle court
+S-2-3,PR-014,V1,C-15,C-15,intact,intact,Castle gate
+S-2-3,PR-011,V1,,,intact,intact,Castle court
+S-2-4,PR-021,V1,,,intact,intact,Roadside
+S-3-1,PR-008,V1,,,intact,intact,Palace
+S-3-1,PR-005,V2,C-01,C-01,intact,intact,Palace
+S-3-1,PR-012,V2,C-01,C-01,intact,intact,Palace
+S-3-1,PR-016,V1,,,intact,intact,Palace
+S-3-2,PR-003,V1,C-02,C-02,intact,consumed,Palace
+S-3-3,PR-010,V1,C-12,C-12,intact,intact,Park path
+S-3-4,PR-010,V1,,,intact,intact,Banquet hall
+S-3-4,PR-006,V1,,,intact,intact,Banquet hall
+S-3-4,PR-007,V1,,,intact,intact,Banquet hall
+S-3-4,PR-008,V1,,,intact,intact,Banquet hall
+S-3-4,PR-005,V2,C-01,C-01,intact,intact,Banquet hall
+S-3-4,PR-028,V1,,,intact,intact,Banquet hall
+S-3-4,PR-027,V1,,,intact,intact,Banquet hall
+S-3-5,PR-018,V1,,,intact,intact,Heath
+S-4-1,PR-009,V1,,,intact,intact,Cave
+S-4-1,PR-018,V1,,,intact,intact,Cave
+S-4-1,PR-019,V1,,,intact,intact,Cave
+S-4-1,PR-020,V1,,,intact,intact,Cave
+S-4-3,PR-013,V1,C-04,C-04,intact,intact,England
+S-4-3,PR-022,V1,C-07,C-07,intact,intact,England
+S-5-1,PR-004,V1,C-23,C-02,intact,intact,Dunsinane
+S-5-1,PR-003,V1,C-02,C-02,intact,intact,Dunsinane
+S-5-1,PR-024,V1,C-22,C-22,intact,intact,Dunsinane
+S-5-2,PR-029,V1,,,intact,intact,Dunsinane field
+S-5-2,PR-016,V1,,,intact,intact,Dunsinane field
+S-5-3,PR-012,V2,C-01,C-01,intact,intact,Dunsinane
+S-5-3,PR-024,V1,C-22,C-22,intact,intact,Dunsinane
+S-5-4,PR-026,V2,,,intact,intact,Birnam Wood
+S-5-4,PR-025,V1,C-26,C-26,intact,intact,Birnam Wood
+S-5-4,PR-029,V1,,,intact,intact,Birnam Wood
+S-5-5,PR-012,V2,C-01,C-01,intact,intact,Dunsinane
+S-5-5,PR-016,V1,,,intact,intact,Dunsinane
+S-5-6,PR-026,V2,,,intact,intact,Dunsinane gates
+S-5-6,PR-013,V1,C-04,C-04,intact,intact,Dunsinane gates
+S-5-6,PR-025,V1,C-26,C-26,intact,intact,Dunsinane gates
+S-5-6,PR-029,V1,,,intact,intact,Dunsinane gates
+S-5-7,PR-012,V1,C-01,C-01,intact,intact,Dunsinane field
+S-5-7,PR-013,V1,C-04,C-04,intact,intact,Dunsinane field
+S-5-8,PR-017,V2,C-04,C-04,intact,intact,Dunsinane field
+S-5-8,PR-005,V2,C-01,C-06,intact,intact,Dunsinane field
+S-5-8,PR-013,V1,C-04,C-04,intact,intact,Dunsinane field
+S-5-8,PR-016,V1,,,intact,intact,Dunsinane field
