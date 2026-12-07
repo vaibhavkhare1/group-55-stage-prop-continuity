@@ -1,0 +1,187 @@
+Executed scenario transcripts
+
+Each scenario starts on a fresh seeded database.
+
+UC1 Scene prop lookup with clarification [stage_manager]
+
+You: Which props are needed?
+Assistant [clarification]: Which scene? For example: act 2 scene 2, or 2.2.
+Expected: {"status": "clarification"}
+Result: PASS
+
+You: Act 2 Scene 2
+Assistant [success]: S-2-2 (The murder): 4 prop requirement(s) recorded.
+  Macbeth's dagger: required V2, live V2
+  Grooms' daggers: required V1, live V1
+  Banquet goblet: required V1, live V1
+  Basin of water: required V1, live V1
+Expected: {"status": "success", "props_count": 4, "scope_id": "S-2-2"}
+Result: PASS
+
+UC2 Continuity check with remembered scope and prop [stage_manager]
+
+You: Any conflicts in Act 3?
+Assistant [success]: 4 continuity conflict(s) found in S-3-1..S-3-6.
+  C5 S-3-1: PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded
+  C1 S-3-4: Scene requires PR-006 V1 but V2 is live at this point in the running order
+  C2 S-3-4: PR-010 is at 'Park path' in S-3-3 and 'Banquet hall' in S-3-4 with 1 min between (needs 5)
+  C3 S-3-4: P-14 changes from Murderer 2 (S-3-3) to Lord (S-3-4) with 1 min between (needs 3)
+Expected: {"status": "success", "finding_count": 4}
+Result: PASS
+
+You: Only for the crown.
+Assistant [success]: 1 continuity conflict(s) found in S-3-1..S-3-6.
+  C5 S-3-1: PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded
+Expected: {"status": "success", "finding_count": 1, "codes": ["C5"], "scope_id": "A-3", "prop_id": "PR-005"}
+Result: PASS
+
+You: What about Act 2?
+Assistant [success]: No continuity conflicts found in S-2-1..S-2-4 under rules-v1.
+Expected: {"status": "success", "finding_count": 0, "scope_id": "A-2", "prop_id": "PR-005"}
+Result: PASS
+
+UC3 Authorised prop version change with slot filling [prop_master]
+
+You: Change the goblet
+Assistant [clarification]: Which version should it change to (for example V2) and which scene should it start from (for example 3.4)?
+Expected: {"status": "clarification"}
+Result: PASS
+
+You: V1
+Assistant [clarification]: Which scene should it start from (for example 3.4)?
+Expected: {"status": "clarification"}
+Result: PASS
+
+You: from 3.4
+Assistant [success]: Done: Banquet goblet set to V1 from S-3-4 onward. No new continuity conflicts.
+Expected: {"status": "success", "changes_applied": 1, "scope_id": "S-3-4", "prop_id": "PR-006"}
+Result: PASS
+
+You: Any conflicts in the whole production?
+Assistant [success]: 7 continuity conflict(s) found in S-1-1..S-5-8.
+  C3 S-2-4: P-07 plays Old Man and Ross in the same scene
+  C5 S-3-1: PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded
+  C2 S-3-4: PR-010 is at 'Park path' in S-3-3 and 'Banquet hall' in S-3-4 with 1 min between (needs 5)
+  C3 S-3-4: P-14 changes from Murderer 2 (S-3-3) to Lord (S-3-4) with 1 min between (needs 3)
+  C4 S-5-1: PR-003 V1 was consumed in S-3-2 but is required again in S-5-1 with no replacement version
+  C1 S-5-7: Scene requires PR-012 V1 but V2 is live at this point in the running order
+  C2 S-5-7: PR-013 is at 'Dunsinane gates' in S-5-6 and 'Dunsinane field' in S-5-7 with 1 min between (needs 5)
+Expected: {"status": "success", "finding_count": 7}
+Result: PASS
+
+UC4 Performer check with a new act [stage_manager]
+
+You: Is Ross double-booked in Act 2?
+Assistant [success]: P-07 (Ross, Old Man): 1 casting conflict(s) in S-2-1..S-2-4.
+  C3 S-2-4: P-07 plays Old Man and Ross in the same scene
+Expected: {"status": "success", "finding_count": 1, "codes": ["C3"]}
+Result: PASS
+
+You: What about Act 4?
+Assistant [success]: P-07 (Ross, Old Man): no casting conflicts in S-4-1..S-4-3.
+Expected: {"status": "success", "finding_count": 0, "scope_id": "A-4", "character": "C-07"}
+Result: PASS
+
+UC5 Notification is explicitly simulated [stage_manager]
+
+You: Tell the prop master about the 3.4 conflict
+Assistant [simulated]: Simulated: message for prop_master stored (outbox #1). It was NOT sent.
+Expected: {"status": "simulated", "reason_code": "NOT_DELIVERED", "changes_applied": 0}
+Result: PASS
+
+UC6 Crown handoff resolves a conflict [stage_manager]
+
+You: Any conflicts in Act 3 Scene 1?
+Assistant [success]: 1 continuity conflict(s) found in S-3-1..S-3-1.
+  C5 S-3-1: PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded
+Expected: {"status": "success", "finding_count": 1, "codes": ["C5"]}
+Result: PASS
+
+You: Duncan passes the crown to Macbeth in 2.4
+Assistant [success]: Done: Crown handed from Duncan to Macbeth in S-2-4. No new continuity conflicts.
+Expected: {"status": "success", "changes_applied": 1}
+Result: PASS
+
+You: Any conflicts in Act 3 Scene 1?
+Assistant [success]: No continuity conflicts found in S-3-1..S-3-1 under rules-v1.
+Expected: {"status": "success", "finding_count": 0}
+Result: PASS
+
+You: Any conflicts in the whole production?
+Assistant [success]: 7 continuity conflict(s) found in S-1-1..S-5-8.
+  C3 S-2-4: P-07 plays Old Man and Ross in the same scene
+  C1 S-3-4: Scene requires PR-006 V1 but V2 is live at this point in the running order
+  C2 S-3-4: PR-010 is at 'Park path' in S-3-3 and 'Banquet hall' in S-3-4 with 1 min between (needs 5)
+  C3 S-3-4: P-14 changes from Murderer 2 (S-3-3) to Lord (S-3-4) with 1 min between (needs 3)
+  C4 S-5-1: PR-003 V1 was consumed in S-3-2 but is required again in S-5-1 with no replacement version
+  C1 S-5-7: Scene requires PR-012 V1 but V2 is live at this point in the running order
+  C2 S-5-7: PR-013 is at 'Dunsinane gates' in S-5-6 and 'Dunsinane field' in S-5-7 with 1 min between (needs 5)
+Expected: {"status": "success", "finding_count": 7}
+Result: PASS
+
+N1 Invalid scene followed by graceful recovery [stage_manager]
+
+You: Any conflicts in Act 9 Scene 9?
+Assistant [refused]: Scene S-9-9 does not exist in the running order.
+Expected: {"status": "refused", "reason_code": "NOT_FOUND", "changes_applied": 0}
+Result: PASS
+
+You: Any conflicts in Act 4 Scene 2?
+Assistant [success]: No continuity conflicts found in S-4-2..S-4-2 under rules-v1.
+Expected: {"status": "success", "finding_count": 0}
+Result: PASS
+
+N2 Ambiguous prop clarified and unsafe change refused [prop_master]
+
+You: Change the dagger to V2 from 1.5
+Assistant [clarification]: Which prop do you mean: Macbeth's dagger, Grooms' daggers?
+Expected: {"status": "clarification"}
+Result: PASS
+
+You: Macbeth's dagger
+Assistant [refused]: Not applied. Macbeth's dagger set to V2 from S-1-5 onward would create 1 new conflict(s).
+  C1 S-2-1: Scene requires PR-001 V1 but V2 is live at this point in the running order
+Expected: {"status": "refused", "reason_code": "CONTINUITY_CONFLICT", "changes_applied": 0, "scope_id": "S-1-5", "prop_id": "PR-001"}
+Result: PASS
+
+N3 Invalid giver is refused without applying the handoff [stage_manager]
+
+You: Macbeth passes the crown to Duncan in 2.4
+Assistant [refused]: Not applied. Crown handed from Macbeth to Duncan in S-2-4 would create 1 new conflict(s).
+  C5 S-2-4: PR-005 handoff in S-2-4 names Macbeth as giver, but Duncan currently holds it
+Expected: {"status": "refused", "reason_code": "CONTINUITY_CONFLICT", "changes_applied": 0}
+Result: PASS
+
+You: Any conflicts in the whole production?
+Assistant [success]: 8 continuity conflict(s) found in S-1-1..S-5-8.
+  C3 S-2-4: P-07 plays Old Man and Ross in the same scene
+  C5 S-3-1: PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded
+  C1 S-3-4: Scene requires PR-006 V1 but V2 is live at this point in the running order
+  C2 S-3-4: PR-010 is at 'Park path' in S-3-3 and 'Banquet hall' in S-3-4 with 1 min between (needs 5)
+  C3 S-3-4: P-14 changes from Murderer 2 (S-3-3) to Lord (S-3-4) with 1 min between (needs 3)
+  C4 S-5-1: PR-003 V1 was consumed in S-3-2 but is required again in S-5-1 with no replacement version
+  C1 S-5-7: Scene requires PR-012 V1 but V2 is live at this point in the running order
+  C2 S-5-7: PR-013 is at 'Dunsinane gates' in S-5-6 and 'Dunsinane field' in S-5-7 with 1 min between (needs 5)
+Expected: {"status": "success", "finding_count": 8}
+Result: PASS
+
+N4 Stage manager change requires approval [stage_manager]
+
+You: Replace the cracked goblet with V1 from 3.4
+Assistant [pending_approval]: Not applied. Role 'stage_manager' cannot do this directly; approval request AR-0001 was raised for a production manager.
+Expected: {"status": "pending_approval", "reason_code": "AUTHORITY_REQUIRED", "changes_applied": 0}
+Result: PASS
+
+You: Any conflicts in the whole production?
+Assistant [success]: 8 continuity conflict(s) found in S-1-1..S-5-8.
+  C3 S-2-4: P-07 plays Old Man and Ross in the same scene
+  C5 S-3-1: PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded
+  C1 S-3-4: Scene requires PR-006 V1 but V2 is live at this point in the running order
+  C2 S-3-4: PR-010 is at 'Park path' in S-3-3 and 'Banquet hall' in S-3-4 with 1 min between (needs 5)
+  C3 S-3-4: P-14 changes from Murderer 2 (S-3-3) to Lord (S-3-4) with 1 min between (needs 3)
+  C4 S-5-1: PR-003 V1 was consumed in S-3-2 but is required again in S-5-1 with no replacement version
+  C1 S-5-7: Scene requires PR-012 V1 but V2 is live at this point in the running order
+  C2 S-5-7: PR-013 is at 'Dunsinane gates' in S-5-6 and 'Dunsinane field' in S-5-7 with 1 min between (needs 5)
+Expected: {"status": "success", "finding_count": 8}
+Result: PASS
+
