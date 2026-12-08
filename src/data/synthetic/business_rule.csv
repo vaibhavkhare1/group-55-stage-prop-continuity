@@ -1,0 +1,4 @@
+rule_set,key,value,description
+rules-v1,min_quick_change_min,3,Minimum minutes a performer needs between two different characters (C3)
+rules-v1,min_reset_min,5,Minimum minutes to move a prop to a new position between scenes (C2)
+rules-v1,consumed_state,consumed,prop state_out value that means the prop version no longer exists (C4)

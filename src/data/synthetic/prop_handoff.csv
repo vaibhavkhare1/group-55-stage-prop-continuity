@@ -1,0 +1,4 @@
+id,prop_id,from_character,to_character,scene_id,script_revision,logged_by
+1,PR-002,C-01,C-02,S-2-2,R3,seed
+2,PR-004,C-23,C-02,S-5-1,R3,seed
+3,PR-005,C-01,C-06,S-5-8,R3,seed

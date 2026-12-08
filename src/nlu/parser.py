@@ -17,7 +17,7 @@ NLUResult = Union[ResolvedRequest, Clarification]
 SCENE_RES = [
     re.compile(r"act\s*(\d+)\s*[,;:\-]?\s*(?:and\s+)?scene\s*(\d+)"),
     re.compile(r"scene\s*(\d+)\s*\.\s*(\d+)"),
-    re.compile(r"(?<![\d.])(\d)\.(\d)(?![\d.])"),
+    re.compile(r"(?<![\d.])(\d)\.(\d)(?!\d|\.\d)"),
 ]
 ACT_RE = re.compile(r"\bact\s*(\d+)\b")
 
@@ -49,7 +49,7 @@ def _detect_intent(t: str) -> Optional[Intent]:
         return Intent.NOTIFY_TEAM
     if re.search(r"\b(hand|hands|handed|handoff|pass|passes|passed|give|gives|gave|transfer)\b", t):
         return Intent.LOG_HANDOFF
-    if re.search(r"\b(double[- ]?booked|quick change|clash(es)? for|casting conflict|available)\b", t):
+    if re.search(r"\b(double[- ]?booked|quick change|clash(es)? for|casting conflicts?|overlapping roles?|available)\b", t):
         return Intent.CHECK_PERFORMER
     if re.search(r"\b(replace|swap|switch|change|use|update|set)\b", t):
         return Intent.LOG_PROP_CHANGE

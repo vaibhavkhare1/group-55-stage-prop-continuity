@@ -1,0 +1,19 @@
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Stage Prop Chatbot",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "src.app",
+            "args": [
+                "--role",
+                "stage_manager"
+            ],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": true
+        }
+    ]
+}
