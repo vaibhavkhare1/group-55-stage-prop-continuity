@@ -1,0 +1,1724 @@
+{
+  "measured_at_utc": "2026-12-07T14:34:30.799120+00:00",
+  "source_files_sha256": {
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/app/__main__.py": "c1aaeda104d6a1f01ea359bb9d47763c7d20b8fb0f9d00450f378ad346006cbd",
+    "src/app/cli.py": "0fb4f308486bf3b61ba9df2b2de3441506df1cff54dd4d35e5e375e9e245a274",
+    "src/config.py": "1dfcd5e1a7d7d3e97c0b58318d2361cdf384a3e2df0e2c781bca758abd8bc1db",
+    "src/continuity/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/continuity/queries.py": "6440cf0cf56c3c4290a2548cc0fdd55c8b0939e45408b9541d6ced5d137b3539",
+    "src/continuity/rules.py": "b7048d3d76a4db5aa84aa9030f86a4850c627ae56a8a91dfb078fe673f88dc25",
+    "src/contracts.py": "545021b6bdd7bdd0c77a1c745b71f936651ac910a555b06725e208930d9da024",
+    "src/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/data/build_db.py": "6d64f6b2703d7c80e4f059385c87e1d17dca94780255757e92d578f99446caf8",
+    "src/data/db.py": "cef6b7817668dc87df527f811e01bfc72219a4a61028b189966318819d09048d",
+    "src/data/load_script_lines.py": "be7c56e4e628619864536f643d723812a21c2c92460a8e105ce781b0ea43aed5",
+    "src/data/schema.sql": "99cd4b37831193ccbe56c295d558fc93e3deead8c246bd8e1618375c68f9b8b1",
+    "src/data/seed.py": "3a12d1a878c84f2c469053691b6e915fa3d491dbb4014130a0a86d2e58dad779",
+    "src/data/seed_data.py": "6a94047c789326e27d4ad7ed7aa8da53c56520109cdef2c9be8f2000f51c7127",
+    "src/demo.py": "fa2a1470a7345bddbe23a51f33a54f0accc68549677eb34a52666959bb96a804",
+    "src/dialogue/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/dialogue/manager.py": "6cc078f9079076a1a4a583ecaa92fa31ee06ee994e5f0fce34776e1b888de389",
+    "src/engine.py": "c48a61a39c110f2fff725c06d5bb6a1ae7bd87621c5dc83340aa522452c4b2a7",
+    "src/evaluate.py": "68918221aebb26c9c7f3ae6bb0220d5150ac8a94081c30460a578180bb3c755d",
+    "src/governance/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/governance/approvals.py": "7ba6609f05360d5e8abe51ab5c0c9d5a3e506ed0700fbd2211755c8d5ba730a3",
+    "src/governance/audit.py": "36669e91c50bc8b3fa6c02555bece65d30874f09f1d0b9e54477b0d8ee34fd6a",
+    "src/governance/gates.py": "649ec46517e09442226b482540323690f282e334fa27f7953cb310a502abaa29",
+    "src/governance/outbox.py": "2dffaeedac73aedbcab3e9da1170083ace6c0757ad48b768c56fd3ae0b2a4ffa",
+    "src/nlu/__init__.py": "c0564fabfc770f8cd3430504a3f73d10279fbeab41ab3734dc1d4d756f65dd21",
+    "src/nlu/gazetteer.py": "f95c708ab9ca37beeb02acd7fbda05c1dc4db20d2b08cfda94a94cc013958359",
+    "src/nlu/llm_fallback.py": "d4cf5138cb9cf9843591146a8808b2185e3c5251d41a97d69a38c4590dad7adc",
+    "src/nlu/parser.py": "e0740c6fe9f95c5b9e244e3ef9c53ec3496963d6cdd0faafe091f5fe27d30560",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/conftest.py": "28568f687ce6cfe3a41694d7645ad9ecf675a42e694f4c80aaa1df06e2dc25e1",
+    "tests/evaluation_utterances.json": "66bb39e734c4858d09ab0c2e58ce2839cde31ac37f7f5617a642a86f035944d1",
+    "tests/expected.json": "828149f33132b3620a7749f5ddb616ee1114b7d2530124df087c977967a50576",
+    "tests/ground_truth.sql": "01ec78ccc5c2da215a9d9e1c2bcd5b5bd5c00b8e4ec0afd519771ea0e376770e",
+    "tests/test_cli.py": "30147a31a537185cb021692d084ef943ea66c16719f826ee44daf670bf5a9baa",
+    "tests/test_continuity_boundaries.py": "0a9c2e4a6b21c4b65b4336ee87e942b9c00d7c2f0bad936e423b68ce5dfb5b1d",
+    "tests/test_contracts.py": "ecd0c9f8a318bb78016ab33c61b4c2196b59d6fdb89eec0ebbafaa89528b1c42",
+    "tests/test_conversation_metrics.py": "cfa34a97d0d53ff29c2c8b57df645916e8d18841b3a74a61402b5fc4f3e633cd",
+    "tests/test_data.py": "1c797c982cab3e0287946d01af523f8bed7bac8846c421d78c83d1b947aea5b1",
+    "tests/test_dialogue.py": "4c2d3c533b9ea989a87d8101112d319577811e7564ef01003c0acf12f601b2fb",
+    "tests/test_engine.py": "a9c35d649b3417863e2b77d55a3f3a0f68ad06f860f81231c9d6daef8d843c25",
+    "tests/test_evaluation.py": "e8ae92d7d3bb740494e48778de44c8e7985f0a5a007f958e43fd071cfa93d069",
+    "tests/test_governance.py": "a8bfdb46f0048c9a8ad34d8472160e8c85b1290a9e704d8696e1bbda08dca759",
+    "tests/test_ground_truth.py": "1d55687c04bab77c34f91658f20f16cb2e053f0dc3b377c17ed0502295158752",
+    "tests/test_handoff_chains.py": "cae983cfd8672e46d8a6e64fb75d88df51c5ee9140369afdd588054d357adbca",
+    "tests/test_nlu.py": "14fc2b8e92866410bbf3ded630a09d39f19a7a3c1f892715a024165068c416df",
+    "tests/test_nlu_regressions.py": "40ed2c2c796333a779602b567ab69c88960c0568137a65b43dc959a690c3dea9",
+    "requirements-lock.txt": "6a13cd851223c80aa29a28d5495638b0699979668a3ea70d0aab431b330da607",
+    "pytest.ini": "eb06fd6a11670a8364a4babe3059d7a64d262ea03ae2be2e3cfe5ea6f7ce000d"
+  },
+  "source_fingerprint": "23c0ca4d3a7b1202fe463e2150f5823f86ca176ce7294ebeba277545f1b7007f",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "architecture": "arm64",
+    "libraries": {
+      "sqlalchemy": "2.1.10",
+      "pydantic": "2.14.4",
+      "pandas": "3.1.2",
+      "python-dotenv": "1.2.4",
+      "rich": "15.0.0",
+      "ollama": "0.6.5",
+      "pytest": "9.2.0",
+      "pytest-cov": "7.1.0"
+    },
+    "mode": "deterministic rules; use_llm=False",
+    "model_id": null,
+    "quantization": null,
+    "inference_framework": null,
+    "batch_size": 1,
+    "revision": "R3",
+    "rule_set": "rules-v1"
+  },
+  "dataset_counts": {
+    "scene": 28,
+    "character": 27,
+    "performer": 14,
+    "casting": 27,
+    "scene_cast": 108,
+    "prop": 30,
+    "prop_version": 36,
+    "prop_timeline": 36,
+    "scene_prop": 68,
+    "prop_handoff": 3,
+    "app_user": 4,
+    "role_permission": 18,
+    "business_rule": 3,
+    "script_line": 0,
+    "approval_request": 0,
+    "audit_log": 0,
+    "notification_outbox": 0
+  },
+  "nlu": {
+    "cases": 18,
+    "correct_intents": 18,
+    "intent_accuracy": 1.0,
+    "slot_metrics": {
+      "tp": 29,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "results": [
+      {
+        "text": "Please list props for act 2 scene 2.",
+        "expected_intent": "lookup_scene_props",
+        "actual_intent": "lookup_scene_props",
+        "expected_slots": {
+          "scope": "scene:S-2-2"
+        },
+        "actual_slots": {
+          "scope": "scene:S-2-2"
+        },
+        "passed": true
+      },
+      {
+        "text": "What props are needed in scene 5.8?",
+        "expected_intent": "lookup_scene_props",
+        "actual_intent": "lookup_scene_props",
+        "expected_slots": {
+          "scope": "scene:S-5-8"
+        },
+        "actual_slots": {
+          "scope": "scene:S-5-8"
+        },
+        "passed": true
+      },
+      {
+        "text": "What does Macbeth need to carry in Act 2 Scene 2?",
+        "expected_intent": "lookup_scene_props",
+        "actual_intent": "lookup_scene_props",
+        "expected_slots": {
+          "scope": "scene:S-2-2"
+        },
+        "actual_slots": {
+          "scope": "scene:S-2-2"
+        },
+        "passed": true
+      },
+      {
+        "text": "Check continuity in act 3.",
+        "expected_intent": "check_continuity",
+        "actual_intent": "check_continuity",
+        "expected_slots": {
+          "scope": "act:A-3"
+        },
+        "actual_slots": {
+          "scope": "act:A-3"
+        },
+        "passed": true
+      },
+      {
+        "text": "Any mismatches in 5.7?",
+        "expected_intent": "check_continuity",
+        "actual_intent": "check_continuity",
+        "expected_slots": {
+          "scope": "scene:S-5-7"
+        },
+        "actual_slots": {
+          "scope": "scene:S-5-7"
+        },
+        "passed": true
+      },
+      {
+        "text": "Any issues with the crown in the entire production?",
+        "expected_intent": "check_continuity",
+        "actual_intent": "check_continuity",
+        "expected_slots": {
+          "scope": "production:P-01",
+          "prop": "PR-005"
+        },
+        "actual_slots": {
+          "scope": "production:P-01",
+          "prop": "PR-005"
+        },
+        "passed": true
+      },
+      {
+        "text": "Is Ross available in act 2?",
+        "expected_intent": "check_performer",
+        "actual_intent": "check_performer",
+        "expected_slots": {
+          "character": "C-07",
+          "scope": "act:A-2"
+        },
+        "actual_slots": {
+          "scope": "act:A-2",
+          "character": "C-07"
+        },
+        "passed": true
+      },
+      {
+        "text": "Are there casting conflicts for Lady Macbeth in 5.1?",
+        "expected_intent": "check_performer",
+        "actual_intent": "check_performer",
+        "expected_slots": {
+          "character": "C-02",
+          "scope": "scene:S-5-1"
+        },
+        "actual_slots": {
+          "scope": "scene:S-5-1",
+          "character": "C-02"
+        },
+        "passed": true
+      },
+      {
+        "text": "Switch the goblet to V1 from 3.4.",
+        "expected_intent": "log_prop_change",
+        "actual_intent": "log_prop_change",
+        "expected_slots": {
+          "scope": "scene:S-3-4",
+          "prop": "PR-006",
+          "to": "V1"
+        },
+        "actual_slots": {
+          "scope": "scene:S-3-4",
+          "prop": "PR-006",
+          "to": "V1"
+        },
+        "passed": true
+      },
+      {
+        "text": "Use the chalice version 1 starting act 3 scene 4.",
+        "expected_intent": "log_prop_change",
+        "actual_intent": "log_prop_change",
+        "expected_slots": {
+          "scope": "scene:S-3-4",
+          "prop": "PR-006",
+          "to": "V1"
+        },
+        "actual_slots": {
+          "scope": "scene:S-3-4",
+          "prop": "PR-006",
+          "to": "V1"
+        },
+        "passed": true
+      },
+      {
+        "text": "Duncan gives the crown to Macbeth in scene 2.4.",
+        "expected_intent": "log_handoff",
+        "actual_intent": "log_handoff",
+        "expected_slots": {
+          "scope": "scene:S-2-4",
+          "prop": "PR-005",
+          "character": "C-05",
+          "to_character": "C-01"
+        },
+        "actual_slots": {
+          "scope": "scene:S-2-4",
+          "prop": "PR-005",
+          "character": "C-05",
+          "to_character": "C-01"
+        },
+        "passed": true
+      },
+      {
+        "text": "Please inform the prop master about problems in act 3.",
+        "expected_intent": "notify_team",
+        "actual_intent": "notify_team",
+        "expected_slots": {
+          "scope": "act:A-3",
+          "notify": "prop_master:continuity conflict"
+        },
+        "actual_slots": {
+          "scope": "act:A-3",
+          "notify": "prop_master:continuity conflict"
+        },
+        "passed": true
+      },
+      {
+        "text": "Approve AR-0002.",
+        "expected_intent": "approve_request",
+        "actual_intent": "approve_request",
+        "expected_slots": {
+          "request_ref": "AR-0002",
+          "decision": "approve"
+        },
+        "actual_slots": {
+          "request_ref": "AR-0002",
+          "decision": "approve"
+        },
+        "passed": true
+      },
+      {
+        "text": "Decline AR-0007.",
+        "expected_intent": "approve_request",
+        "actual_intent": "approve_request",
+        "expected_slots": {
+          "request_ref": "AR-0007",
+          "decision": "reject"
+        },
+        "actual_slots": {
+          "request_ref": "AR-0007",
+          "decision": "reject"
+        },
+        "passed": true
+      },
+      {
+        "text": "Does Ross have overlapping roles in act 2?",
+        "expected_intent": "check_performer",
+        "actual_intent": "check_performer",
+        "expected_slots": {
+          "character": "C-07",
+          "scope": "act:A-2"
+        },
+        "actual_slots": {
+          "scope": "act:A-2",
+          "character": "C-07"
+        },
+        "passed": true
+      },
+      {
+        "text": "Could you check it?",
+        "expected_intent": "clarification",
+        "actual_intent": "clarification",
+        "expected_slots": {},
+        "actual_slots": {},
+        "passed": true
+      },
+      {
+        "text": "Please change the dagger to V2 from 1.5.",
+        "expected_intent": "clarification",
+        "actual_intent": "clarification",
+        "expected_slots": {},
+        "actual_slots": {},
+        "passed": true
+      },
+      {
+        "text": "Notify someone about this.",
+        "expected_intent": "clarification",
+        "actual_intent": "clarification",
+        "expected_slots": {},
+        "actual_slots": {},
+        "passed": true
+      }
+    ],
+    "clarification_metrics": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "dataset_note": "Additional fixed development/evaluation utterances authored after the baseline. Failures informed parser repairs, so this is a regression score, not a held-out generalisation estimate or independently collected user benchmark."
+  },
+  "seeded_continuity": {
+    "metrics": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "expected_count": 8,
+    "actual_count": 8,
+    "duplicates": 0,
+    "by_rule": {
+      "C3": 2,
+      "C5": 1,
+      "C1": 2,
+      "C2": 2,
+      "C4": 1
+    }
+  },
+  "handoff_cases": {
+    "cases": 7,
+    "passed": 7,
+    "results": [
+      {
+        "case": "direct",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "case": "valid multi-hop",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "case": "unordered input",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "case": "missing transfer",
+        "expected": [
+          [
+            "S-1-4",
+            "Alice",
+            "Carol"
+          ]
+        ],
+        "actual": [
+          [
+            "S-1-4",
+            "Alice",
+            "Carol"
+          ]
+        ],
+        "passed": true
+      },
+      {
+        "case": "transfer away after direct match",
+        "expected": [
+          [
+            "S-1-4",
+            "Bob",
+            "Carol"
+          ]
+        ],
+        "actual": [
+          [
+            "S-1-4",
+            "Bob",
+            "Carol"
+          ]
+        ],
+        "passed": true
+      },
+      {
+        "case": "wrong giver",
+        "expected": [
+          [
+            "S-1-2",
+            "Alice",
+            "Bob"
+          ]
+        ],
+        "actual": [
+          [
+            "S-1-2",
+            "Alice",
+            "Bob"
+          ]
+        ],
+        "passed": true
+      },
+      {
+        "case": "return trip",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      }
+    ]
+  },
+  "scenarios": {
+    "cases": 10,
+    "passed": 10,
+    "results": [
+      {
+        "id": "UC1",
+        "title": "Scene prop lookup with clarification",
+        "role": "stage_manager",
+        "turns": [
+          {
+            "question": "Which props are needed?",
+            "expected": {
+              "status": "clarification"
+            },
+            "actual": {
+              "status": "clarification",
+              "message": "Which scene? For example: act 2 scene 2, or 2.2.",
+              "candidates": [],
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": []
+            },
+            "passed": true
+          },
+          {
+            "question": "Act 2 Scene 2",
+            "expected": {
+              "status": "success",
+              "props_count": 4,
+              "scope_id": "S-2-2"
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "S-2-2 (The murder): 4 prop requirement(s) recorded.",
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 4,
+              "codes": [],
+              "findings": [],
+              "data": {
+                "scene": "S-2-2",
+                "title": "The murder",
+                "location": "Castle court",
+                "props": [
+                  {
+                    "prop_id": "PR-001",
+                    "name": "Macbeth's dagger",
+                    "required_version": "V2",
+                    "state_in": "bloodied",
+                    "state_out": "bloodied",
+                    "placed_at": "Castle court",
+                    "holder_start": "Macbeth",
+                    "holder_end": "Macbeth",
+                    "live_version": "V2"
+                  },
+                  {
+                    "prop_id": "PR-002",
+                    "name": "Grooms' daggers",
+                    "required_version": "V1",
+                    "state_in": "intact",
+                    "state_out": "intact",
+                    "placed_at": "Castle court",
+                    "holder_start": "Macbeth",
+                    "holder_end": "Lady Macbeth",
+                    "live_version": "V1"
+                  },
+                  {
+                    "prop_id": "PR-006",
+                    "name": "Banquet goblet",
+                    "required_version": "V1",
+                    "state_in": "intact",
+                    "state_out": "intact",
+                    "placed_at": "Castle court",
+                    "holder_start": null,
+                    "holder_end": null,
+                    "live_version": "V1"
+                  },
+                  {
+                    "prop_id": "PR-015",
+                    "name": "Basin of water",
+                    "required_version": "V1",
+                    "state_in": "intact",
+                    "state_out": "intact",
+                    "placed_at": "Castle court",
+                    "holder_start": null,
+                    "holder_end": null,
+                    "live_version": "V1"
+                  }
+                ],
+                "cast": [
+                  {
+                    "character": "Macbeth",
+                    "performer": "P-01"
+                  },
+                  {
+                    "character": "Lady Macbeth",
+                    "performer": "P-02"
+                  }
+                ]
+              },
+              "audit_id": "au_0001",
+              "approval_id": null,
+              "scope_id": "S-2-2",
+              "prop_id": null,
+              "character": null
+            },
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "UC2",
+        "title": "Continuity check with remembered scope and prop",
+        "role": "stage_manager",
+        "turns": [
+          {
+            "question": "Any conflicts in Act 3?",
+            "expected": {
+              "status": "success",
+              "finding_count": 4
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "4 continuity conflict(s) found in S-3-1..S-3-6.",
+              "changes_applied": 0,
+              "finding_count": 4,
+              "props_count": 0,
+              "codes": [
+                "C5",
+                "C1",
+                "C2",
+                "C3"
+              ],
+              "findings": [
+                {
+                  "code": "C5",
+                  "scene": "S-3-1",
+                  "prop": "PR-005",
+                  "performer": null,
+                  "expected": "Duncan",
+                  "found": "Macbeth",
+                  "detail": "PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded"
+                },
+                {
+                  "code": "C1",
+                  "scene": "S-3-4",
+                  "prop": "PR-006",
+                  "performer": null,
+                  "expected": "V1",
+                  "found": "V2",
+                  "detail": "Scene requires PR-006 V1 but V2 is live at this point in the running order"
+                },
+                {
+                  "code": "C2",
+                  "scene": "S-3-4",
+                  "prop": "PR-010",
+                  "performer": null,
+                  "expected": "Park path",
+                  "found": "Banquet hall",
+                  "detail": "PR-010 is at 'Park path' in S-3-3 and 'Banquet hall' in S-3-4 with 1 min between (needs 5)"
+                },
+                {
+                  "code": "C3",
+                  "scene": "S-3-4",
+                  "prop": null,
+                  "performer": "P-14",
+                  "expected": null,
+                  "found": null,
+                  "detail": "P-14 changes from Murderer 2 (S-3-3) to Lord (S-3-4) with 1 min between (needs 3)"
+                }
+              ],
+              "data": {
+                "conflict_count": 4
+              },
+              "audit_id": "au_0001",
+              "approval_id": null,
+              "scope_id": "A-3",
+              "prop_id": null,
+              "character": null
+            },
+            "passed": true
+          },
+          {
+            "question": "Only for the crown.",
+            "expected": {
+              "status": "success",
+              "finding_count": 1,
+              "codes": [
+                "C5"
+              ],
+              "scope_id": "A-3",
+              "prop_id": "PR-005"
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "1 continuity conflict(s) found in S-3-1..S-3-6.",
+              "changes_applied": 0,
+              "finding_count": 1,
+              "props_count": 0,
+              "codes": [
+                "C5"
+              ],
+              "findings": [
+                {
+                  "code": "C5",
+                  "scene": "S-3-1",
+                  "prop": "PR-005",
+                  "performer": null,
+                  "expected": "Duncan",
+                  "found": "Macbeth",
+                  "detail": "PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded"
+                }
+              ],
+              "data": {
+                "conflict_count": 1
+              },
+              "audit_id": "au_0002",
+              "approval_id": null,
+              "scope_id": "A-3",
+              "prop_id": "PR-005",
+              "character": null
+            },
+            "passed": true
+          },
+          {
+            "question": "What about Act 2?",
+            "expected": {
+              "status": "success",
+              "finding_count": 0,
+              "scope_id": "A-2",
+              "prop_id": "PR-005"
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "No continuity conflicts found in S-2-1..S-2-4 under rules-v1.",
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": [],
+              "findings": [],
+              "data": {
+                "conflict_count": 0
+              },
+              "audit_id": "au_0003",
+              "approval_id": null,
+              "scope_id": "A-2",
+              "prop_id": "PR-005",
+              "character": null
+            },
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "UC3",
+        "title": "Authorised prop version change with slot filling",
+        "role": "prop_master",
+        "turns": [
+          {
+            "question": "Change the goblet",
+            "expected": {
+              "status": "clarification"
+            },
+            "actual": {
+              "status": "clarification",
+              "message": "Which version should it change to (for example V2) and which scene should it start from (for example 3.4)?",
+              "candidates": [],
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": []
+            },
+            "passed": true
+          },
+          {
+            "question": "V1",
+            "expected": {
+              "status": "clarification"
+            },
+            "actual": {
+              "status": "clarification",
+              "message": "Which scene should it start from (for example 3.4)?",
+              "candidates": [],
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": []
+            },
+            "passed": true
+          },
+          {
+            "question": "from 3.4",
+            "expected": {
+              "status": "success",
+              "changes_applied": 1,
+              "scope_id": "S-3-4",
+              "prop_id": "PR-006"
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "Done: Banquet goblet set to V1 from S-3-4 onward. No new continuity conflicts.",
+              "changes_applied": 1,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": [],
+              "findings": [],
+              "data": {
+                "applied": "Banquet goblet set to V1 from S-3-4 onward"
+              },
+              "audit_id": "au_0001",
+              "approval_id": null,
+              "scope_id": "S-3-4",
+              "prop_id": "PR-006",
+              "character": null
+            },
+            "passed": true
+          },
+          {
+            "question": "Any conflicts in the whole production?",
+            "expected": {
+              "status": "success",
+              "finding_count": 7
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "7 continuity conflict(s) found in S-1-1..S-5-8.",
+              "changes_applied": 0,
+              "finding_count": 7,
+              "props_count": 0,
+              "codes": [
+                "C3",
+                "C5",
+                "C2",
+                "C3",
+                "C4",
+                "C1",
+                "C2"
+              ],
+              "findings": [
+                {
+                  "code": "C3",
+                  "scene": "S-2-4",
+                  "prop": null,
+                  "performer": "P-07",
+                  "expected": null,
+                  "found": null,
+                  "detail": "P-07 plays Old Man and Ross in the same scene"
+                },
+                {
+                  "code": "C5",
+                  "scene": "S-3-1",
+                  "prop": "PR-005",
+                  "performer": null,
+                  "expected": "Duncan",
+                  "found": "Macbeth",
+                  "detail": "PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded"
+                },
+                {
+                  "code": "C2",
+                  "scene": "S-3-4",
+                  "prop": "PR-010",
+                  "performer": null,
+                  "expected": "Park path",
+                  "found": "Banquet hall",
+                  "detail": "PR-010 is at 'Park path' in S-3-3 and 'Banquet hall' in S-3-4 with 1 min between (needs 5)"
+                },
+                {
+                  "code": "C3",
+                  "scene": "S-3-4",
+                  "prop": null,
+                  "performer": "P-14",
+                  "expected": null,
+                  "found": null,
+                  "detail": "P-14 changes from Murderer 2 (S-3-3) to Lord (S-3-4) with 1 min between (needs 3)"
+                },
+                {
+                  "code": "C4",
+                  "scene": "S-5-1",
+                  "prop": "PR-003",
+                  "performer": null,
+                  "expected": "available",
+                  "found": "consumed",
+                  "detail": "PR-003 V1 was consumed in S-3-2 but is required again in S-5-1 with no replacement version"
+                },
+                {
+                  "code": "C1",
+                  "scene": "S-5-7",
+                  "prop": "PR-012",
+                  "performer": null,
+                  "expected": "V1",
+                  "found": "V2",
+                  "detail": "Scene requires PR-012 V1 but V2 is live at this point in the running order"
+                },
+                {
+                  "code": "C2",
+                  "scene": "S-5-7",
+                  "prop": "PR-013",
+                  "performer": null,
+                  "expected": "Dunsinane gates",
+                  "found": "Dunsinane field",
+                  "detail": "PR-013 is at 'Dunsinane gates' in S-5-6 and 'Dunsinane field' in S-5-7 with 1 min between (needs 5)"
+                }
+              ],
+              "data": {
+                "conflict_count": 7
+              },
+              "audit_id": "au_0002",
+              "approval_id": null,
+              "scope_id": "P-01",
+              "prop_id": null,
+              "character": null
+            },
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "UC4",
+        "title": "Performer check with a new act",
+        "role": "stage_manager",
+        "turns": [
+          {
+            "question": "Is Ross double-booked in Act 2?",
+            "expected": {
+              "status": "success",
+              "finding_count": 1,
+              "codes": [
+                "C3"
+              ]
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "P-07 (Ross, Old Man): 1 casting conflict(s) in S-2-1..S-2-4.",
+              "changes_applied": 0,
+              "finding_count": 1,
+              "props_count": 0,
+              "codes": [
+                "C3"
+              ],
+              "findings": [
+                {
+                  "code": "C3",
+                  "scene": "S-2-4",
+                  "prop": null,
+                  "performer": "P-07",
+                  "expected": null,
+                  "found": null,
+                  "detail": "P-07 plays Old Man and Ross in the same scene"
+                }
+              ],
+              "data": {
+                "performer": "P-07",
+                "characters": [
+                  "Ross",
+                  "Old Man"
+                ],
+                "conflict_count": 1
+              },
+              "audit_id": "au_0001",
+              "approval_id": null,
+              "scope_id": "A-2",
+              "prop_id": null,
+              "character": "C-07"
+            },
+            "passed": true
+          },
+          {
+            "question": "What about Act 4?",
+            "expected": {
+              "status": "success",
+              "finding_count": 0,
+              "scope_id": "A-4",
+              "character": "C-07"
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "P-07 (Ross, Old Man): no casting conflicts in S-4-1..S-4-3.",
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": [],
+              "findings": [],
+              "data": {
+                "performer": "P-07",
+                "characters": [
+                  "Ross",
+                  "Old Man"
+                ],
+                "conflict_count": 0
+              },
+              "audit_id": "au_0002",
+              "approval_id": null,
+              "scope_id": "A-4",
+              "prop_id": null,
+              "character": "C-07"
+            },
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "UC5",
+        "title": "Notification is explicitly simulated",
+        "role": "stage_manager",
+        "turns": [
+          {
+            "question": "Tell the prop master about the 3.4 conflict",
+            "expected": {
+              "status": "simulated",
+              "reason_code": "NOT_DELIVERED",
+              "changes_applied": 0
+            },
+            "actual": {
+              "status": "simulated",
+              "reason_code": "NOT_DELIVERED",
+              "message": "Simulated: message for prop_master stored (outbox #1). It was NOT sent.",
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": [],
+              "findings": [],
+              "data": {
+                "outbox_id": 1,
+                "recipient_role": "prop_master",
+                "body": "[continuity conflict] S-3-4..S-3-4: 3 open continuity conflict(s). Raised by U-01 (stage_manager).",
+                "note": "Dry run: stored in the outbox, not delivered."
+              },
+              "audit_id": "au_0001",
+              "approval_id": null,
+              "scope_id": "S-3-4",
+              "prop_id": null,
+              "character": null
+            },
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "UC6",
+        "title": "Crown handoff resolves a conflict",
+        "role": "stage_manager",
+        "turns": [
+          {
+            "question": "Any conflicts in Act 3 Scene 1?",
+            "expected": {
+              "status": "success",
+              "finding_count": 1,
+              "codes": [
+                "C5"
+              ]
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "1 continuity conflict(s) found in S-3-1..S-3-1.",
+              "changes_applied": 0,
+              "finding_count": 1,
+              "props_count": 0,
+              "codes": [
+                "C5"
+              ],
+              "findings": [
+                {
+                  "code": "C5",
+                  "scene": "S-3-1",
+                  "prop": "PR-005",
+                  "performer": null,
+                  "expected": "Duncan",
+                  "found": "Macbeth",
+                  "detail": "PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded"
+                }
+              ],
+              "data": {
+                "conflict_count": 1
+              },
+              "audit_id": "au_0001",
+              "approval_id": null,
+              "scope_id": "S-3-1",
+              "prop_id": null,
+              "character": null
+            },
+            "passed": true
+          },
+          {
+            "question": "Duncan passes the crown to Macbeth in 2.4",
+            "expected": {
+              "status": "success",
+              "changes_applied": 1
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "Done: Crown handed from Duncan to Macbeth in S-2-4. No new continuity conflicts.",
+              "changes_applied": 1,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": [],
+              "findings": [],
+              "data": {
+                "applied": "Crown handed from Duncan to Macbeth in S-2-4"
+              },
+              "audit_id": "au_0002",
+              "approval_id": null,
+              "scope_id": "S-2-4",
+              "prop_id": "PR-005",
+              "character": "C-05"
+            },
+            "passed": true
+          },
+          {
+            "question": "Any conflicts in Act 3 Scene 1?",
+            "expected": {
+              "status": "success",
+              "finding_count": 0
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "No continuity conflicts found in S-3-1..S-3-1 under rules-v1.",
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": [],
+              "findings": [],
+              "data": {
+                "conflict_count": 0
+              },
+              "audit_id": "au_0003",
+              "approval_id": null,
+              "scope_id": "S-3-1",
+              "prop_id": null,
+              "character": null
+            },
+            "passed": true
+          },
+          {
+            "question": "Any conflicts in the whole production?",
+            "expected": {
+              "status": "success",
+              "finding_count": 7
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "7 continuity conflict(s) found in S-1-1..S-5-8.",
+              "changes_applied": 0,
+              "finding_count": 7,
+              "props_count": 0,
+              "codes": [
+                "C3",
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C1",
+                "C2"
+              ],
+              "findings": [
+                {
+                  "code": "C3",
+                  "scene": "S-2-4",
+                  "prop": null,
+                  "performer": "P-07",
+                  "expected": null,
+                  "found": null,
+                  "detail": "P-07 plays Old Man and Ross in the same scene"
+                },
+                {
+                  "code": "C1",
+                  "scene": "S-3-4",
+                  "prop": "PR-006",
+                  "performer": null,
+                  "expected": "V1",
+                  "found": "V2",
+                  "detail": "Scene requires PR-006 V1 but V2 is live at this point in the running order"
+                },
+                {
+                  "code": "C2",
+                  "scene": "S-3-4",
+                  "prop": "PR-010",
+                  "performer": null,
+                  "expected": "Park path",
+                  "found": "Banquet hall",
+                  "detail": "PR-010 is at 'Park path' in S-3-3 and 'Banquet hall' in S-3-4 with 1 min between (needs 5)"
+                },
+                {
+                  "code": "C3",
+                  "scene": "S-3-4",
+                  "prop": null,
+                  "performer": "P-14",
+                  "expected": null,
+                  "found": null,
+                  "detail": "P-14 changes from Murderer 2 (S-3-3) to Lord (S-3-4) with 1 min between (needs 3)"
+                },
+                {
+                  "code": "C4",
+                  "scene": "S-5-1",
+                  "prop": "PR-003",
+                  "performer": null,
+                  "expected": "available",
+                  "found": "consumed",
+                  "detail": "PR-003 V1 was consumed in S-3-2 but is required again in S-5-1 with no replacement version"
+                },
+                {
+                  "code": "C1",
+                  "scene": "S-5-7",
+                  "prop": "PR-012",
+                  "performer": null,
+                  "expected": "V1",
+                  "found": "V2",
+                  "detail": "Scene requires PR-012 V1 but V2 is live at this point in the running order"
+                },
+                {
+                  "code": "C2",
+                  "scene": "S-5-7",
+                  "prop": "PR-013",
+                  "performer": null,
+                  "expected": "Dunsinane gates",
+                  "found": "Dunsinane field",
+                  "detail": "PR-013 is at 'Dunsinane gates' in S-5-6 and 'Dunsinane field' in S-5-7 with 1 min between (needs 5)"
+                }
+              ],
+              "data": {
+                "conflict_count": 7
+              },
+              "audit_id": "au_0004",
+              "approval_id": null,
+              "scope_id": "P-01",
+              "prop_id": null,
+              "character": null
+            },
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "N1",
+        "title": "Invalid scene followed by graceful recovery",
+        "role": "stage_manager",
+        "turns": [
+          {
+            "question": "Any conflicts in Act 9 Scene 9?",
+            "expected": {
+              "status": "refused",
+              "reason_code": "NOT_FOUND",
+              "changes_applied": 0
+            },
+            "actual": {
+              "status": "refused",
+              "reason_code": "NOT_FOUND",
+              "message": "Scene S-9-9 does not exist in the running order.",
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": [],
+              "findings": [],
+              "data": {},
+              "audit_id": "au_0001",
+              "approval_id": null,
+              "scope_id": "S-9-9",
+              "prop_id": null,
+              "character": null
+            },
+            "passed": true
+          },
+          {
+            "question": "Any conflicts in Act 4 Scene 2?",
+            "expected": {
+              "status": "success",
+              "finding_count": 0
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "No continuity conflicts found in S-4-2..S-4-2 under rules-v1.",
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": [],
+              "findings": [],
+              "data": {
+                "conflict_count": 0
+              },
+              "audit_id": "au_0002",
+              "approval_id": null,
+              "scope_id": "S-4-2",
+              "prop_id": null,
+              "character": null
+            },
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "N2",
+        "title": "Ambiguous prop clarified and unsafe change refused",
+        "role": "prop_master",
+        "turns": [
+          {
+            "question": "Change the dagger to V2 from 1.5",
+            "expected": {
+              "status": "clarification"
+            },
+            "actual": {
+              "status": "clarification",
+              "message": "Which prop do you mean: Macbeth's dagger, Grooms' daggers?",
+              "candidates": [
+                "Macbeth's dagger",
+                "Grooms' daggers"
+              ],
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": []
+            },
+            "passed": true
+          },
+          {
+            "question": "Macbeth's dagger",
+            "expected": {
+              "status": "refused",
+              "reason_code": "CONTINUITY_CONFLICT",
+              "changes_applied": 0,
+              "scope_id": "S-1-5",
+              "prop_id": "PR-001"
+            },
+            "actual": {
+              "status": "refused",
+              "reason_code": "CONTINUITY_CONFLICT",
+              "message": "Not applied. Macbeth's dagger set to V2 from S-1-5 onward would create 1 new conflict(s).",
+              "changes_applied": 0,
+              "finding_count": 1,
+              "props_count": 0,
+              "codes": [
+                "C1"
+              ],
+              "findings": [
+                {
+                  "code": "C1",
+                  "scene": "S-2-1",
+                  "prop": "PR-001",
+                  "performer": null,
+                  "expected": "V1",
+                  "found": "V2",
+                  "detail": "Scene requires PR-001 V1 but V2 is live at this point in the running order"
+                }
+              ],
+              "data": {},
+              "audit_id": "au_0001",
+              "approval_id": null,
+              "scope_id": "S-1-5",
+              "prop_id": "PR-001",
+              "character": null
+            },
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "N3",
+        "title": "Invalid giver is refused without applying the handoff",
+        "role": "stage_manager",
+        "turns": [
+          {
+            "question": "Macbeth passes the crown to Duncan in 2.4",
+            "expected": {
+              "status": "refused",
+              "reason_code": "CONTINUITY_CONFLICT",
+              "changes_applied": 0
+            },
+            "actual": {
+              "status": "refused",
+              "reason_code": "CONTINUITY_CONFLICT",
+              "message": "Not applied. Crown handed from Macbeth to Duncan in S-2-4 would create 1 new conflict(s).",
+              "changes_applied": 0,
+              "finding_count": 1,
+              "props_count": 0,
+              "codes": [
+                "C5"
+              ],
+              "findings": [
+                {
+                  "code": "C5",
+                  "scene": "S-2-4",
+                  "prop": "PR-005",
+                  "performer": null,
+                  "expected": "Duncan",
+                  "found": "Macbeth",
+                  "detail": "PR-005 handoff in S-2-4 names Macbeth as giver, but Duncan currently holds it"
+                }
+              ],
+              "data": {},
+              "audit_id": "au_0001",
+              "approval_id": null,
+              "scope_id": "S-2-4",
+              "prop_id": "PR-005",
+              "character": "C-01"
+            },
+            "passed": true
+          },
+          {
+            "question": "Any conflicts in the whole production?",
+            "expected": {
+              "status": "success",
+              "finding_count": 8
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "8 continuity conflict(s) found in S-1-1..S-5-8.",
+              "changes_applied": 0,
+              "finding_count": 8,
+              "props_count": 0,
+              "codes": [
+                "C3",
+                "C5",
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C1",
+                "C2"
+              ],
+              "findings": [
+                {
+                  "code": "C3",
+                  "scene": "S-2-4",
+                  "prop": null,
+                  "performer": "P-07",
+                  "expected": null,
+                  "found": null,
+                  "detail": "P-07 plays Old Man and Ross in the same scene"
+                },
+                {
+                  "code": "C5",
+                  "scene": "S-3-1",
+                  "prop": "PR-005",
+                  "performer": null,
+                  "expected": "Duncan",
+                  "found": "Macbeth",
+                  "detail": "PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded"
+                },
+                {
+                  "code": "C1",
+                  "scene": "S-3-4",
+                  "prop": "PR-006",
+                  "performer": null,
+                  "expected": "V1",
+                  "found": "V2",
+                  "detail": "Scene requires PR-006 V1 but V2 is live at this point in the running order"
+                },
+                {
+                  "code": "C2",
+                  "scene": "S-3-4",
+                  "prop": "PR-010",
+                  "performer": null,
+                  "expected": "Park path",
+                  "found": "Banquet hall",
+                  "detail": "PR-010 is at 'Park path' in S-3-3 and 'Banquet hall' in S-3-4 with 1 min between (needs 5)"
+                },
+                {
+                  "code": "C3",
+                  "scene": "S-3-4",
+                  "prop": null,
+                  "performer": "P-14",
+                  "expected": null,
+                  "found": null,
+                  "detail": "P-14 changes from Murderer 2 (S-3-3) to Lord (S-3-4) with 1 min between (needs 3)"
+                },
+                {
+                  "code": "C4",
+                  "scene": "S-5-1",
+                  "prop": "PR-003",
+                  "performer": null,
+                  "expected": "available",
+                  "found": "consumed",
+                  "detail": "PR-003 V1 was consumed in S-3-2 but is required again in S-5-1 with no replacement version"
+                },
+                {
+                  "code": "C1",
+                  "scene": "S-5-7",
+                  "prop": "PR-012",
+                  "performer": null,
+                  "expected": "V1",
+                  "found": "V2",
+                  "detail": "Scene requires PR-012 V1 but V2 is live at this point in the running order"
+                },
+                {
+                  "code": "C2",
+                  "scene": "S-5-7",
+                  "prop": "PR-013",
+                  "performer": null,
+                  "expected": "Dunsinane gates",
+                  "found": "Dunsinane field",
+                  "detail": "PR-013 is at 'Dunsinane gates' in S-5-6 and 'Dunsinane field' in S-5-7 with 1 min between (needs 5)"
+                }
+              ],
+              "data": {
+                "conflict_count": 8
+              },
+              "audit_id": "au_0002",
+              "approval_id": null,
+              "scope_id": "P-01",
+              "prop_id": null,
+              "character": null
+            },
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "N4",
+        "title": "Stage manager change requires approval",
+        "role": "stage_manager",
+        "turns": [
+          {
+            "question": "Replace the cracked goblet with V1 from 3.4",
+            "expected": {
+              "status": "pending_approval",
+              "reason_code": "AUTHORITY_REQUIRED",
+              "changes_applied": 0
+            },
+            "actual": {
+              "status": "pending_approval",
+              "reason_code": "AUTHORITY_REQUIRED",
+              "message": "Not applied. Role 'stage_manager' cannot do this directly; approval request AR-0001 was raised for a production manager.",
+              "changes_applied": 0,
+              "finding_count": 0,
+              "props_count": 0,
+              "codes": [],
+              "findings": [],
+              "data": {},
+              "audit_id": "au_0001",
+              "approval_id": "AR-0001",
+              "scope_id": "S-3-4",
+              "prop_id": "PR-006",
+              "character": null
+            },
+            "passed": true
+          },
+          {
+            "question": "Any conflicts in the whole production?",
+            "expected": {
+              "status": "success",
+              "finding_count": 8
+            },
+            "actual": {
+              "status": "success",
+              "reason_code": null,
+              "message": "8 continuity conflict(s) found in S-1-1..S-5-8.",
+              "changes_applied": 0,
+              "finding_count": 8,
+              "props_count": 0,
+              "codes": [
+                "C3",
+                "C5",
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C1",
+                "C2"
+              ],
+              "findings": [
+                {
+                  "code": "C3",
+                  "scene": "S-2-4",
+                  "prop": null,
+                  "performer": "P-07",
+                  "expected": null,
+                  "found": null,
+                  "detail": "P-07 plays Old Man and Ross in the same scene"
+                },
+                {
+                  "code": "C5",
+                  "scene": "S-3-1",
+                  "prop": "PR-005",
+                  "performer": null,
+                  "expected": "Duncan",
+                  "found": "Macbeth",
+                  "detail": "PR-005 is last held by Duncan but starts S-3-1 with Macbeth; no valid handoff chain recorded"
+                },
+                {
+                  "code": "C1",
+                  "scene": "S-3-4",
+                  "prop": "PR-006",
+                  "performer": null,
+                  "expected": "V1",
+                  "found": "V2",
+                  "detail": "Scene requires PR-006 V1 but V2 is live at this point in the running order"
+                },
+                {
+                  "code": "C2",
+                  "scene": "S-3-4",
+                  "prop": "PR-010",
+                  "performer": null,
+                  "expected": "Park path",
+                  "found": "Banquet hall",
+                  "detail": "PR-010 is at 'Park path' in S-3-3 and 'Banquet hall' in S-3-4 with 1 min between (needs 5)"
+                },
+                {
+                  "code": "C3",
+                  "scene": "S-3-4",
+                  "prop": null,
+                  "performer": "P-14",
+                  "expected": null,
+                  "found": null,
+                  "detail": "P-14 changes from Murderer 2 (S-3-3) to Lord (S-3-4) with 1 min between (needs 3)"
+                },
+                {
+                  "code": "C4",
+                  "scene": "S-5-1",
+                  "prop": "PR-003",
+                  "performer": null,
+                  "expected": "available",
+                  "found": "consumed",
+                  "detail": "PR-003 V1 was consumed in S-3-2 but is required again in S-5-1 with no replacement version"
+                },
+                {
+                  "code": "C1",
+                  "scene": "S-5-7",
+                  "prop": "PR-012",
+                  "performer": null,
+                  "expected": "V1",
+                  "found": "V2",
+                  "detail": "Scene requires PR-012 V1 but V2 is live at this point in the running order"
+                },
+                {
+                  "code": "C2",
+                  "scene": "S-5-7",
+                  "prop": "PR-013",
+                  "performer": null,
+                  "expected": "Dunsinane gates",
+                  "found": "Dunsinane field",
+                  "detail": "PR-013 is at 'Dunsinane gates' in S-5-6 and 'Dunsinane field' in S-5-7 with 1 min between (needs 5)"
+                }
+              ],
+              "data": {
+                "conflict_count": 8
+              },
+              "audit_id": "au_0002",
+              "approval_id": null,
+              "scope_id": "P-01",
+              "prop_id": null,
+              "character": null
+            },
+            "passed": true
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "conversational_metrics": {
+    "context_carryover": {
+      "cases": 6,
+      "passed": 6,
+      "success_rate": 1.0
+    },
+    "false_success": {
+      "cases": 5,
+      "false_claims": 0,
+      "rate": 0.0
+    }
+  },
+  "latency": {
+    "method": "perf_counter around dialogue resolution, engine execution and audit write; startup, DB build and terminal rendering excluded; sequential local requests",
+    "results": [
+      {
+        "question": "Any conflicts in the whole production?",
+        "repetitions": 20,
+        "warmup": 2,
+        "unit": "milliseconds",
+        "mean": 57.664966594893485,
+        "median": 36.44056248595007,
+        "p95": 152.3595604026923,
+        "min": 16.015583998523653,
+        "max": 217.21008297754452,
+        "stdev": 51.96165991391484,
+        "samples": [
+          27.735875046346337,
+          30.79262498067692,
+          42.088499991223216,
+          107.58454201277345,
+          77.98795803682879,
+          59.98508294578642,
+          103.04308397462592,
+          148.94637500401586,
+          217.21008297754452,
+          50.49125000368804,
+          68.64487496204674,
+          42.13170800358057,
+          23.652083007618785,
+          24.943791970144957,
+          24.101249990053475,
+          29.703665990382433,
+          17.0633330126293,
+          16.015583998523653,
+          21.491457999218255,
+          19.686207990162075
+        ]
+      },
+      {
+        "question": "Which props are in Act 2 Scene 2?",
+        "repetitions": 20,
+        "warmup": 2,
+        "unit": "milliseconds",
+        "mean": 33.26671265531331,
+        "median": 16.812604008009657,
+        "p95": 116.98443394852802,
+        "min": 9.140333975665271,
+        "max": 128.9420829853043,
+        "stdev": 37.53206460744281,
+        "samples": [
+          16.217084019444883,
+          17.3320000176318,
+          14.168624999001622,
+          34.50212499592453,
+          15.506625000853091,
+          128.9420829853043,
+          35.4447920108214,
+          116.35508399922401,
+          17.128749983385205,
+          15.374874987173826,
+          9.140333975665271,
+          13.952708046417683,
+          19.72083398140967,
+          26.960792019963264,
+          15.885042026638985,
+          110.59508298058063,
+          10.381209023762494,
+          16.49645803263411,
+          13.731667015235871,
+          17.49808300519362
+        ]
+      }
+    ]
+  },
+  "acceptance_checks": {
+    "seed_exact": true,
+    "handoff_regressions": true,
+    "scenario_success": true,
+    "context_carryover": true,
+    "zero_false_success": true,
+    "intent_accuracy_at_least_90_percent": true,
+    "slot_f1_at_least_90_percent": true,
+    "local_read_p95_under_500ms": true
+  },
+  "all_acceptance_checks_pass": true
+}
