@@ -1,0 +1,31 @@
+id,name,category
+PR-001,Macbeth's dagger,weapon
+PR-002,Grooms' daggers,weapon
+PR-003,Lady Macbeth's letter,paper
+PR-004,Candle,light
+PR-005,Crown,costume
+PR-006,Banquet goblet,tableware
+PR-007,Banquet table,furniture
+PR-008,Throne,furniture
+PR-009,Cauldron,set dressing
+PR-010,Torch,light
+PR-011,Bell,sound
+PR-012,Macbeth's sword,weapon
+PR-013,Macduff's sword,weapon
+PR-014,Porter's keys,hand prop
+PR-015,Basin of water,hand prop
+PR-016,Banner,set dressing
+PR-017,Severed head,hand prop
+PR-018,Witches' herbs,hand prop
+PR-019,Apparition masks,costume
+PR-020,Glass of kings,hand prop
+PR-021,Camp stool,furniture
+PR-022,Scroll,paper
+PR-023,Bloodied cloth,costume
+PR-024,Doctor's bag,hand prop
+PR-025,Shield,weapon
+PR-026,Birnam branches,set dressing
+PR-027,Wine flask,tableware
+PR-028,Ghost chair,furniture
+PR-029,Drum,sound
+PR-030,Duncan's cloak,costume
