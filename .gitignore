@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+# generated database (rebuilt by: python -m src.data.build_db)
+*.db
+# licensed/bulk script text is never committed
+src/data/script/
