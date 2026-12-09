@@ -1,0 +1,20 @@
+[
+  {"text":"Please list props for act 2 scene 2.","intent":"lookup_scene_props","slots":{"scope":"scene:S-2-2"}},
+  {"text":"What props are needed in scene 5.8?","intent":"lookup_scene_props","slots":{"scope":"scene:S-5-8"}},
+  {"text":"What does Macbeth need to carry in Act 2 Scene 2?","intent":"lookup_scene_props","slots":{"scope":"scene:S-2-2"}},
+  {"text":"Check continuity in act 3.","intent":"check_continuity","slots":{"scope":"act:A-3"}},
+  {"text":"Any mismatches in 5.7?","intent":"check_continuity","slots":{"scope":"scene:S-5-7"}},
+  {"text":"Any issues with the crown in the entire production?","intent":"check_continuity","slots":{"scope":"production:P-01","prop":"PR-005"}},
+  {"text":"Is Ross available in act 2?","intent":"check_performer","slots":{"character":"C-07","scope":"act:A-2"}},
+  {"text":"Are there casting conflicts for Lady Macbeth in 5.1?","intent":"check_performer","slots":{"character":"C-02","scope":"scene:S-5-1"}},
+  {"text":"Switch the goblet to V1 from 3.4.","intent":"log_prop_change","slots":{"scope":"scene:S-3-4","prop":"PR-006","to":"V1"}},
+  {"text":"Use the chalice version 1 starting act 3 scene 4.","intent":"log_prop_change","slots":{"scope":"scene:S-3-4","prop":"PR-006","to":"V1"}},
+  {"text":"Duncan gives the crown to Macbeth in scene 2.4.","intent":"log_handoff","slots":{"scope":"scene:S-2-4","prop":"PR-005","character":"C-05","to_character":"C-01"}},
+  {"text":"Please inform the prop master about problems in act 3.","intent":"notify_team","slots":{"scope":"act:A-3","notify":"prop_master:continuity conflict"}},
+  {"text":"Approve AR-0002.","intent":"approve_request","slots":{"request_ref":"AR-0002","decision":"approve"}},
+  {"text":"Decline AR-0007.","intent":"approve_request","slots":{"request_ref":"AR-0007","decision":"reject"}},
+  {"text":"Does Ross have overlapping roles in act 2?","intent":"check_performer","slots":{"character":"C-07","scope":"act:A-2"}},
+  {"text":"Could you check it?","intent":"clarification","slots":{}},
+  {"text":"Please change the dagger to V2 from 1.5.","intent":"clarification","slots":{}},
+  {"text":"Notify someone about this.","intent":"clarification","slots":{}}
+]

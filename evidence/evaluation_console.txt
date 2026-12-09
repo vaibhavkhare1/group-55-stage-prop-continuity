@@ -1,0 +1,7 @@
+Evaluation saved: /Users/purbashamandal/Documents/Sem 3/Conversational AI/Assignment 1/for Vineet/stage-prop-continuity-v2/evidence/evaluation.json
+Transcripts saved: /Users/purbashamandal/Documents/Sem 3/Conversational AI/Assignment 1/for Vineet/stage-prop-continuity-v2/evidence/scenario_transcripts.txt
+Scenarios: 10/10; handoff cases: 7/7
+NLU accuracy: 1.000; slot F1: 1.000
+Read latency: mean=57.66 ms, p95=152.36 ms, n=20
+Read latency: mean=33.27 ms, p95=116.98 ms, n=20
+Acceptance checks: PASS

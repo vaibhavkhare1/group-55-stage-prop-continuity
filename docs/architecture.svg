@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#526176"/></marker></defs>
+<rect width="1400" height="850" fill="#f5f7fb"/>
+<text x="40" y="62" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172b4d">Group 55 continuity assistant</text>
+<text x="40" y="102" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#526176">Component architecture and request data flow</text>
+<rect x="40" y="150" width="230" height="140" rx="14" fill="white" stroke="#aab7c8" stroke-width="2"/>
+<text x="58" y="188" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#172b4d">Terminal</text>
+<text x="58" y="219" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Typed questions</text>
+<text x="58" y="246" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">/help  /reset  /quit</text>
+<rect x="320" y="150" width="300" height="140" rx="14" fill="white" stroke="#aab7c8" stroke-width="2"/>
+<text x="338" y="188" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#172b4d">Dialogue manager</text>
+<text x="338" y="219" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Resolve follow-ups</text>
+<text x="338" y="246" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Complete clarification</text>
+<text x="338" y="273" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Return typed request</text>
+<rect x="670" y="150" width="230" height="140" rx="14" fill="white" stroke="#aab7c8" stroke-width="2"/>
+<text x="688" y="188" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#172b4d">Language parser</text>
+<text x="688" y="219" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Intent keywords</text>
+<text x="688" y="246" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">DB name matching</text>
+<text x="688" y="273" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Validate slots</text>
+<rect x="950" y="150" width="400" height="140" rx="14" fill="white" stroke="#aab7c8" stroke-width="2"/>
+<text x="968" y="188" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#172b4d">Engine</text>
+<text x="968" y="219" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Validate references and authority</text>
+<text x="968" y="246" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">C1-C5 and transaction gates</text>
+<text x="968" y="273" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Audit actual execution status</text>
+<rect x="320" y="440" width="300" height="150" rx="14" fill="white" stroke="#aab7c8" stroke-width="2"/>
+<text x="338" y="478" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#172b4d">Session memory</text>
+<text x="338" y="509" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Last successful read</text>
+<text x="338" y="536" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Pending clarification</text>
+<text x="338" y="563" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Private to this conversation</text>
+<rect x="950" y="440" width="400" height="150" rx="14" fill="white" stroke="#aab7c8" stroke-width="2"/>
+<text x="968" y="478" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#172b4d">SQLite database</text>
+<text x="968" y="509" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Scenes, cast, props and versions</text>
+<text x="968" y="536" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Handoff history and rules</text>
+<text x="968" y="563" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Approvals, audit and outbox</text>
+<rect x="40" y="440" width="230" height="150" rx="14" fill="white" stroke="#aab7c8" stroke-width="2"/>
+<text x="58" y="478" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#172b4d">Response display</text>
+<text x="58" y="509" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Status and findings</text>
+<text x="58" y="536" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Prop details</text>
+<text x="58" y="563" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#172b4d">Audit / approval ID</text>
+<polyline points="270,220 320,220" fill="none" stroke="#526176" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="620,220 670,220" fill="none" stroke="#526176" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="900,220 950,220" fill="none" stroke="#526176" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="1150,290 1150,440" fill="none" stroke="#526176" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1170" y="367" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#526176">Read / write</text>
+<polyline points="470,290 470,440" fill="none" stroke="#526176" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="490" y="367" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#526176">Retain / reset</text>
+<polyline points="155,440 155,290" fill="none" stroke="#526176" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="55" y="367" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#526176">Answer</text>
+<polyline points="950,260 925,260 925,665 155,665 155,590" fill="none" stroke="#526176" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="430" y="700" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#526176">ResponseEnvelope with actual status and findings</text>
+<polyline points="785,290 785,515 950,515" fill="none" stroke="#526176" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="700" y="557" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#526176">Entity lookup</text>
+<text x="40" y="776" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#172b4d">Deterministic execution: model fallback disabled in CLI and evaluation.</text>
+<text x="40" y="811" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#526176">One production | revision R3 | rules-v1 | domain records persist; session memory resets on exit.</text>
+</svg>
