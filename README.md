@@ -121,7 +121,7 @@ src/dialogue/         session memory, follow-ups and clarification completion
 src/app/              terminal question loop (python -m src.app)
 src/evaluate.py       measured scenarios, NLU, continuity and read latency
 tests/                ground_truth.sql, expected.json and the pytest files
-docs/                 decisions.md, planted_conflicts.md, data_dictionary.md
+docs/                 decisions.md, planted_conflicts.md, data_dictionary.md, er_diagram.md
 evidence/ report/     screenshots, logs, and the technical report
 ```
 

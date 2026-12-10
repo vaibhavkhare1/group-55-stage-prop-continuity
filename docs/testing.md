@@ -19,7 +19,7 @@ and a dependency consistency check. Shell pipefail preserves failure exit codes.
 | Terminal integration | `test_cli.py` | Real parser/engine, clarification answers, failure recovery, help/exit |
 | Language regression | `test_nlu_regressions.py` | Sentence punctuation and casting/overlapping-role phrasing |
 | Permissions and statuses | `test_governance.py` | Approval, refusal, valid fixes, simulated/failed notifications and audit |
-| Data and contracts | `test_data.py`, `test_contracts.py`, `test_ground_truth.py` | Seed integrity, payload rules and 30 SQL references |
+| Data and contracts | `test_data.py`, `test_contracts.py`, `test_ground_truth.py` | Seed integrity, payload rules, 30 SQL references, planted-conflict doc matches seed, and a pandas re-computation of Q08/Q12/Q19 from the CSVs |
 
 ## Expected and actual output
 
