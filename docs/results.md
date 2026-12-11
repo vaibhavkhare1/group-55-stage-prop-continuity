@@ -6,7 +6,7 @@ Measured at 2026-12-07T14:34:30.799120+00:00. These results describe the fixed s
 
 | Check | Recorded result |
 |---|---|
-| Pytest | 154 tests; 0 failures/errors |
+| Pytest | 156 tests; 0 failures/errors |
 | Pytest line coverage | 83.9% overall |
 | Functional and negative scenarios | 10/10 |
 | C5 chain evaluation cases | 7/7 |
